@@ -1,0 +1,24 @@
+Stage 3 spatial and time visualizations
+Input files read: data/cleaned_calls.csv, data/stations.csv, data/wards.csv
+Plotly version: 7.2.0
+Map function: px.scatter_map; selected because it is available in this Plotly version and is the MapLibre successor to the manual's Mapbox API.
+Map style: open-street-map (token-free); center={'lat': 23.75, 'lon': 90.43}; zoom=10.5
+Map HTML size: 5612083 bytes
+Monthly series points: 36; totals sum to cleaned row count 6766.
+Busiest month: 2024-02 (281 calls).
+Quietest month: 2023-07 (123 calls).
+Seasonal decomposition: additive, period=12, trend edge extrapolation=period.
+Caution: 36 monthly points are only 3 seasonal cycles; decomposition is indicative, not strong evidence.
+PNG exports: 6 of 6 succeeded.
+figures\stage3_map.html
+figures\stage3_monthly_calls.html
+figures\stage3_monthly_seasonality.html
+figures\stage3_year_month_heatmap.html
+figures\stage3_weekday_hour_heatmap.html
+figures\stage3_seasonal_decompose.html
+figures\stage3_map.png
+figures\stage3_monthly_calls.png
+figures\stage3_monthly_seasonality.png
+figures\stage3_year_month_heatmap.png
+figures\stage3_weekday_hour_heatmap.png
+figures\stage3_seasonal_decompose.png

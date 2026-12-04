@@ -1,0 +1,664 @@
+% ============================================================
+%  LAB REPORT TEMPLATE  (cover page + report body)
+%  Courses: ADS 0613-214 (AI Lab) and ADS 0613-216 (Data Visualization)
+%
+%  Upload this file + ads_logo.png + your figure files to the
+%  SAME Overleaf project, then Compile (pdfLaTeX).
+%
+%  REPORT CONFIGURATION
+% ============================================================
+
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{booktabs}
+
+% ------------------------------------------------------------
+%  REPORT SETTINGS
+% ------------------------------------------------------------
+\newif\ifailab
+\ailabfalse          % \ailabtrue  = AI Lab report  (ADS 0613-214)
+                     % \ailabfalse = Data Visualization report (ADS 0613-216)
+
+\newcommand{\ReportNumber}{17}
+\newcommand{\ReportTitle}{Urban Fire Emergency Dispatch Visualizer (Project 17)}
+\newcommand{\SubmissionDate}{DD/MM/2026}
+
+% Data Visualization
+\newcommand{\CourseTitle}{Data Visualization}
+\newcommand{\CourseCode}{ADS 0613-216}
+% AI Lab (use these two lines instead for AI Lab reports)
+% \renewcommand{\CourseTitle}{Artificial Intelligence Lab}
+% \renewcommand{\CourseCode}{ADS 0613-214}
+
+% Fixed details
+\newcommand{\StudentName}{Md. Jahidul Hasan Jisan}
+\newcommand{\StudentID}{251035042}
+\newcommand{\SectionName}{251 D1}
+\newcommand{\TeacherName}{MD. Maruful Islam Maruf}
+
+% ------------------------------------------------------------
+%  Code colours and listing styles
+% ------------------------------------------------------------
+\definecolor{codebg}{RGB}{245,245,245}
+\definecolor{keywordcolor}{RGB}{0,0,200}
+\definecolor{commentcolor}{RGB}{60,130,60}
+\definecolor{stringcolor}{RGB}{180,0,0}
+
+\lstset{
+  language=Python,
+  backgroundcolor=\color{codebg},
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{keywordcolor}\bfseries,
+  commentstyle=\color{commentcolor}\itshape,
+  stringstyle=\color{stringcolor},
+  breaklines=true, frame=single,
+  numbers=left, numberstyle=\tiny\color{gray},
+  numbersep=8pt, showstringspaces=false, tabsize=4,
+}
+
+% Style for console output (plain text, no line numbers)
+\lstdefinestyle{output}{
+  language={}, numbers=none,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\color{black}, commentstyle=\color{black}, stringstyle=\color{black},
+}
+
+% ------------------------------------------------------------
+%  Section formatting and page style
+% ------------------------------------------------------------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\itshape}{}{0em}{}
+
+\setlength{\headheight}{14.5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small \CourseCode{} -- \CourseTitle}
+\fancyhead[R]{\small \StudentName}
+\fancyfoot[C]{\thepage}
+
+% ------------------------------------------------------------
+%  Helpers
+% ------------------------------------------------------------
+% Figure that shows a grey box if the image file is missing
+\newcommand{\reportfigure}[3]{% {file}{width}{caption}
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#2]{#1}
+    \caption{#3}
+  \end{figure}}
+
+\renewcommand{\arraystretch}{1.2}
+
+\begin{document}
+
+% ============================================================
+%  COVER PAGE
+% ============================================================
+\begin{titlepage}
+  \centering
+  \IfFileExists{ads_logo.png}{\includegraphics[width=3.5cm]{ads_logo.png}\\[0.5cm]}{\vspace{3.5cm}}
+  {\large \textbf{Green University of Bangladesh}}\\[0.2cm]
+  {\normalsize Department of Artificial Intelligence and Data Science}\\[0.1cm]
+  {\normalsize Semester: (FALL 2026), B.Sc. in ADS (Day)}\\[0.5cm]
+  \noindent\rule{\textwidth}{1pt}\\[0.3cm]
+  {\LARGE\bfseries \ReportTitle
+  \par}
+  \vspace{0.3cm}
+  \noindent\rule{\textwidth}{1pt}\\[0.8cm]
+  {\normalsize Report Number: \ReportNumber}\\[0.15cm]
+  {\normalsize Course Title: \CourseTitle}\\[0.15cm]
+  {\normalsize Course Code: \CourseCode}\\[0.15cm]
+  {\normalsize Section: \SectionName}\\[0.5cm]
+  \begin{tabular}{|>{\centering\arraybackslash}p{6cm}|>{\centering\arraybackslash}p{4cm}|}
+    \hline
+    \multicolumn{2}{|c|}{\textbf{Students Details}} \\
+    \hline
+    \textbf{Name} & \textbf{ID} \\
+    \hline
+    \textbf{\StudentName} & \textbf{\StudentID} \\
+    \hline
+  \end{tabular}\\[0.8cm]
+  {\normalsize Submission Date: \SubmissionDate}\\[0.5cm]
+  {\normalsize Course Teacher's Name: \TeacherName}\\[1.5cm]
+  \begin{tabular}{|p{6cm}|p{6cm}|}
+    \hline
+    \multicolumn{2}{|c|}{Lab Report Status} \\
+    \hline
+    & \\
+    Marks: \hfill & Signature: \hfill \\
+    & \\
+    \hline
+    & \\
+    Comments: \hfill & Date: \hfill \\
+    & \\
+    \hline
+  \end{tabular}
+\end{titlepage}
+% \setcounter{page}{2}   % uncomment if the first body page should show number 2
+
+% ============================================================
+%  REPORT BODY  (starts on page 2)
+% ============================================================
+
+% ---------- 1. Title and Objectives (all reports) ----------
+\section{Experiment Title and Objectives}
+
+\begin{center}
+\begin{tabular}{|p{4cm}|p{10cm}|}
+  \hline
+  \textbf{Item} & \textbf{Details} \\ \hline
+  Experiment No. & \ReportNumber \\ \hline
+  Title & \ReportTitle \\ \hline
+  Course & \CourseTitle{} (\CourseCode), Fall 2026 \\ \hline
+  Tools & Python 3, pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, statsmodels, Kaleido, Streamlit \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection*{Objectives}
+\begin{itemize}[leftmargin=*]
+  \item Clean and prepare the synthetic emergency fire call log and describe its EDA results;
+    \item Apply mode imputation, IQR outlier removal, and min-max normalization;
+    \item Produce static heatmap, box, violin, scatter, correlation, and pair plots;
+    \item Map and analyze spatial and time patterns using Plotly;
+    \item Build an interactive dashboard and audit response-time equity.
+\end{itemize}
+
+
+\ifailab
+% ============================================================
+%  AI LAB REPORT  (ADS 0613-214)
+% ============================================================
+This report is configured for the Data Visualization course.
+
+\else
+% ============================================================
+%  DATA VISUALIZATION REPORT  (ADS 0613-216)
+% ============================================================
+
+% ---------- 2. Theory ----------
+\section{Theory}
+This report uses simple descriptive and statistical methods. Missing severity values are filled by the most frequent severity for each incident type. This is mode imputation. If a value is missing, the most common observed severity in the same incident category replaces it.
+
+For outliers, I use the station-specific IQR rule:
+\[
+IQR=Q_3-Q_1,\qquad
+\text{lower fence}=Q_1-1.5IQR,\qquad
+\text{upper fence}=Q_3+1.5IQR.
+\]
+Values outside these two fences are removed.
+
+Min-max normalization scales a dispatch delay between zero and one:
+\[
+x_{\text{norm}}=\frac{x-x_{\min}}{x_{\max}-x_{\min}}.
+\]
+In the static plots, heatmap color represents incident count or correlation; box and violin plots compare response-time distributions; and scatter, correlation, and pair plots show relationships among distance, delay, travel, response, and resource measures.
+
+The additive time-series model is
+\[
+y_t=T_t+S_t+R_t,
+\]
+where $T_t$, $S_t$, and $R_t$ are trend, seasonality, and residual components. The monthly decomposition uses period 12.
+
+Ordinary least squares (OLS) fits response time as
+\[
+y=\beta_0+\beta_1x+\epsilon.
+\]
+The coefficient $\beta_1$ is the expected response-time change per station-distance unit. $R^2$ is the proportion of response-time variation explained by the model.
+
+One-way ANOVA compares class means, while the Kruskal-Wallis test compares ranked distributions when normality is uncertain. Eta squared describes the proportion of variation associated with the socioeconomic class.
+
+% ---------- 3. Data Source and Preparation ----------
+\section{Data Source and Preparation}
+The data is SYNTHETIC and is designed for Dhaka and Narayanganj. Its wards and stations use approximate coordinates. The results show designed patterns; they are not evidence of real Fire Service performance. The fixed seed is 251035042.
+
+The raw log starts with 7,000 distinct calls. It also contains 560 missing severity tags, 210 dispatch-delay outliers, four exact duplicate rows, and five invalid timestamp strings. The cleaned log is produced after removing and imputing these records.
+
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{5.2cm}|p{1.2cm}|}
+  \hline
+  \textbf{Dataset} & \textbf{Source} & \textbf{Contents} & \textbf{Rows} \\ \hline
+  raw\_calls & stage1\_generate.py & Raw synthetic fire calls & 7004 \\ \hline
+  wards & stage1\_generate.py & 13 ward records for Dhaka and Narayanganj & 13 \\ \hline
+  stations & stage1\_generate.py & 8 station records with approximate coordinates & 8 \\ \hline
+  cleaned\_calls & stage1\_clean.py & Deduplicated and cleaned call records & 6766 \\ \hline
+\end{tabular}
+\end{center}
+
+The preparation process drops exact duplicates and invalid timestamps, imputes severity by incident-type mode, removes station-specific IQR outliers, recomputes response time, min-max normalizes dispatch delay, and validates station distance.
+
+% ---------- 4. Code and Outputs ----------
+\section{Code and Outputs}
+
+\subsection{Task 1: Cleaning and EDA}
+This task prepares the fire-call log and describes its main distributions. It is needed before plotting because missing values and extreme delays can distort averages and scales.
+
+\begin{lstlisting}
+rows_before = len(calls)
+parsed_datetimes = pd.to_datetime(calls["call_datetime"], errors="coerce")
+valid_datetime = parsed_datetimes.notna()
+invalid_datetime_rows = calls.loc[~valid_datetime].copy()
+invalid_datetime_count = int((~valid_datetime).sum())
+calls = calls.loc[valid_datetime].copy()
+calls["call_datetime"] = parsed_datetimes.loc[valid_datetime].to_numpy()
+calls["year"] = calls["call_datetime"].dt.year
+calls["month"] = calls["call_datetime"].dt.month
+calls["hour"] = calls["call_datetime"].dt.hour
+calls["weekday"] = calls["call_datetime"].dt.day_name()
+calls = calls.reset_index(drop=True)
+\end{lstlisting}
+Output:
+\begin{lstlisting}[style=output]
+Stage 1 cleaning log
+Rows at input: 7004
+Final cleaned rows: 6766
+Injected outliers removed by IQR: 209
+Maximum station-distance difference: 0.000556 km
+\end{lstlisting}
+
+\begin{table}[H]
+\centering
+\caption{Cleaning summary}
+\small
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.4cm}|r|r|r|>{\raggedright\arraybackslash}p{6.2cm}|}
+\hline
+\textbf{Step} & \textbf{Before} & \textbf{After} & \textbf{Removed} & \textbf{Details} \\ \hline
+Exact duplicates & 7004 & 7000 & 4 & Duplicate rows dropped \\ \hline
+Invalid timestamps & 7000 & 6995 & 5 & 1 injected outlier also dropped \\ \hline
+Severity imputation & 6995 & 6995 & 0 & 559 missing values imputed \\ \hline
+Station IQR outliers & 6995 & 6766 & 229 & 209 injected and 20 additional rows \\ \hline
+Recompute response & 6766 & 6766 & 0 & Dispatch plus travel time \\ \hline
+Normalize dispatch & 6766 & 6766 & 0 & Range 0--1; source 1.0000--15.4600 \\ \hline
+Validate distance & 6766 & 6766 & 0 & Maximum difference 0.000556 km \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Severity counts before and after imputation}
+\scriptsize
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+\textbf{Severity} & \textbf{Before} & \textbf{Before \%} & \textbf{After} & \textbf{After \%} \\ \hline
+Low & 1469 & 21.0007 & 1469 & 21.0007 \\ \hline
+Medium & 2228 & 31.8513 & 2615 & 37.3838 \\ \hline
+High & 1704 & 24.3603 & 1826 & 26.1044 \\ \hline
+Critical & 1035 & 14.7963 & 1085 & 15.5111 \\ \hline
+Missing & 559 & 7.9914 & 0 & 0.0000 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Station-specific IQR outlier removal}
+\scriptsize
+\begin{tabular}{|l|r|r|r|r|r|r|r|}
+\hline
+\textbf{Station} & \textbf{$Q_1$} & \textbf{$Q_3$} & \textbf{IQR} & \textbf{Lower} & \textbf{Upper} & \textbf{Before} & \textbf{Removed} \\ \hline
+Demra & 7.060 & 10.3025 & 3.2425 & 2.1963 & 15.1663 & 688 & 16 \\ \hline
+Fulbaria & 7.1875 & 10.6125 & 3.4250 & 2.0500 & 15.7500 & 1012 & 37 \\ \hline
+Mirpur & 6.400 & 9.760 & 3.3600 & 1.3600 & 14.8000 & 1169 & 33 \\ \hline
+Narayanganj & 6.010 & 9.540 & 3.5300 & 0.7150 & 14.8350 & 557 & 26 \\ \hline
+Postogola & 6.880 & 10.370 & 3.4900 & 1.6450 & 15.6050 & 815 & 24 \\ \hline
+Siddhirganj & 7.4325 & 10.510 & 3.0775 & 2.8163 & 15.1262 & 786 & 29 \\ \hline
+Tejgaon & 6.580 & 9.950 & 3.3700 & 1.5250 & 15.0050 & 1509 & 48 \\ \hline
+Uttara & 5.930 & 9.285 & 3.3550 & 0.8975 & 14.3175 & 459 & 16 \\ \hline
+\end{tabular}
+\end{table}
+
+The cleaned data contains 6766 rows and 25 columns. Its mean response time is 23.656 minutes, with a median of 22.650 minutes. This stage showed that cleaning removes injected problems without leaving missing severity tags.
+\textbf{Task 1 conclusion.} The log now has valid timestamps, complete severity labels, station-specific IQR filtering, normalized dispatch delay, and validated distances.
+
+\subsection{Task 2: Static Visualizations}
+This task converts the cleaned data into six fixed static plots. It uses Matplotlib and Seaborn for ward, station, severity, resource, and correlation views.
+
+\begin{lstlisting}
+station_order = (
+    calls.groupby("assigned_station")["response_time_min"]
+    .median()
+    .sort_values()
+    .index.tolist()
+)
+station_palette = {
+    station: OKABE_ITO[index]
+    for index, station in enumerate(station_order)
+}
+fig, ax = plt.subplots(figsize=(13, 7))
+sns.boxplot(
+    data=calls,
+    x="assigned_station",
+    y="response_time_min",
+    order=station_order,
+    hue="assigned_station",
+    hue_order=station_order,
+    palette=station_palette,
+    dodge=False,
+    legend=False,
+    showfliers=True,
+    fliersize=2,
+    ax=ax,
+)
+\end{lstlisting}
+Output:
+\begin{lstlisting}[style=output]
+Stage 2 static figures
+Input rows: 6766
+Wards: 13; stations: 8
+Pair plot sample: 1500 of 6766 rows; seed=251035042
+Exports: six figures, each saved as 300 dpi PNG and SVG.
+\end{lstlisting}
+
+\reportfigure{figures/stage2_01_ward_month_heatmap.png}{0.88\textwidth}{Incident counts for each ward and calendar month, pooled across 2023--2025.}
+\reportfigure{figures/stage2_02_response_time_by_station.png}{0.88\textwidth}{Response-time box plots ordered by ascending median for each assigned station.}
+\reportfigure{figures/stage2_03_distance_response_scatter.png}{0.88\textwidth}{Response time versus straight-line station distance, with severity color and units-sent size.}
+\reportfigure{figures/stage2_04_numeric_correlation_heatmap.png}{0.88\textwidth}{Pearson correlations among seven cleaned numeric measures.}
+\reportfigure{figures/stage2_05_response_time_by_severity_violin.png}{0.82\textwidth}{Response-time distributions for Low, Medium, High, and Critical severity calls.}
+\reportfigure{figures/stage2_06_numeric_pairplot.png}{0.92\textwidth}{A seeded 1500-call pair plot of distance, dispatch, travel, response, and units-sent measures.}
+
+The ward heatmap compares incident totals across 13 wards and twelve months. The station box plot makes differences in median and spread visible. The scatter plot combines distance, response time, severity, and units sent. The correlation heatmap summarizes linear relationships for seven numeric measures. The severity violin plot compares shape and quartiles, while the pair plot gives pairwise views of five resource and timing variables.
+\textbf{Task 2 conclusion.} The static plots show the expected synthetic structure clearly: distance and resource measures vary together with response time, and station distributions remain distinguishable.
+
+\subsection{Task 3: Spatial and Time Visualizations}
+This task maps incident and station locations and summarizes call timing. It gives a geographic view and shows monthly, calendar, and within-week patterns in the cleaned calls.
+
+\begin{lstlisting}
+map_function = px.scatter_map if map_function_name == "px.scatter_map" else px.scatter_mapbox
+city_monthly = (
+    calls.assign(month_start=call_month)
+    .groupby(["month_start", "city"])
+    .size()
+    .unstack("city", fill_value=0)
+    .reindex(index=month_starts, fill_value=0)
+)
+total_monthly = city_monthly.sum(axis=1).astype(int)
+average_by_month = (
+    total_monthly.groupby(total_monthly.index.month)
+    .mean()
+    .reindex(MONTHS)
+)
+components = seasonal_decompose(
+        monthly_series,
+        model="additive",
+        period=12,
+        extrapolate_trend="period",
+    )
+\end{lstlisting}
+Output:
+\begin{lstlisting}[style=output]
+Monthly series points: 36; totals sum to cleaned row count 6766.
+Busiest month: 2024-02 (281 calls).
+Quietest month: 2023-07 (123 calls).
+Seasonal decomposition: additive, period=12, trend edge extrapolation=period.
+Caution: 36 monthly points are only 3 seasonal cycles; decomposition is indicative.
+PNG exports: 6 of 6 succeeded.
+\end{lstlisting}
+
+The map PNG is a static export of the interactive Plotly map; its HTML file is in the project \texttt{figures/} folder. Plotly 7.2.0 uses \texttt{px.scatter\_map}, the MapLibre successor to \texttt{scatter\_mapbox}. The map uses the token-free OpenStreetMap style. Monthly totals contain 36 points. The busiest month was 2024-02 with 281 calls, and the quietest was 2023-07 with 123 calls. Calendar-month averages and the year-month heatmap show seasonal and year-to-year patterns. The weekday-hour heatmap groups calls by weekday and hour. The additive decomposition separates observed calls into trend, seasonal, and residual components with period 12. The generator applies Ramadan/Eid weighting to individual dates; any resulting dip is only a daily-level design feature and is not visible after monthly aggregation.
+
+\reportfigure{figures/stage3_map.png}{0.82\textwidth}{Static PNG export of the interactive Plotly map of emergency calls and fire stations.}
+\reportfigure{figures/stage3_monthly_calls.png}{0.82\textwidth}{Monthly emergency call counts for Dhaka, Narayanganj, and the combined total.}
+\reportfigure{figures/stage3_monthly_seasonality.png}{0.82\textwidth}{Average call count by calendar month, averaged over the three observed years.}
+\reportfigure{figures/stage3_year_month_heatmap.png}{0.82\textwidth}{Monthly call totals arranged by calendar year and month.}
+\reportfigure{figures/stage3_weekday_hour_heatmap.png}{0.82\textwidth}{Call counts by weekday and hour of day.}
+\reportfigure{figures/stage3_seasonal_decompose.png}{0.82\textwidth}{Additive decomposition of the 36 monthly totals into observed, trend, seasonal, and residual components.}
+
+\textbf{Task 3 conclusion.} The map and time views describe where the synthetic calls occur and how their totals vary. Three annual cycles are not enough to treat the decomposition as strong seasonal evidence.
+
+\subsection{Task 4: Interactive Dashboard}
+This task combines filters, a map, summary cards, and charts in one Streamlit page. I can change the selected calls and compare the affected views without editing the data.
+
+The severity selector changes the filtered calls used by the cards, map, monthly line, station box plot, and gauges. City and ward selectors and the date-range slider filter the same views. Each station toggle excludes that station's calls and marker when switched off and updates the active fleet total. The response-target slider changes the gauge threshold. Its default is 23 minutes, which rounds the cleaned-data median of 22.65 minutes to the nearest minute; it is a project assumption, not an official service target.
+
+\begin{lstlisting}
+filtered_calls = calls.loc[
+    calls["severity"].isin(selected_severities)
+    & calls["call_datetime"].ge(pd.Timestamp(selected_dates[0]))
+    & calls["call_datetime"].lt(
+        pd.Timestamp(selected_dates[1]) + pd.Timedelta(days=1)
+    )
+    & calls["assigned_station"].isin(
+        [station for station, enabled in station_enabled.items() if enabled]
+    )
+].copy()
+if selected_city != "All cities":
+    filtered_calls = filtered_calls.loc[
+        filtered_calls["city"].eq(selected_city)
+    ]
+if selected_ward != "All wards":
+    filtered_calls = filtered_calls.loc[filtered_calls["ward"].eq(selected_ward)]
+\end{lstlisting}
+
+The gauges refresh every five seconds from a sample of up to 200 filtered calls. The response mean, percentage at or under the target, and percentage marked as having a unit available are sample estimates. Availability comes from the synthetic \texttt{unit\_available} field, not a live fleet feed.
+
+\begin{lstlisting}
+@st.fragment(run_every=5)
+def show_simulated_gauges(filtered_calls, response_target):
+    tick = st.session_state.get("simulated_tick", 0) + 1
+    st.session_state["simulated_tick"] = tick
+    sample_size = min(200, len(filtered_calls))
+    sample = filtered_calls.sample(
+        n=sample_size,
+        replace=False,
+        random_state=SEED + tick,
+    )
+    average_response = float(sample["response_time_min"].mean())
+    under_target = float(sample["response_time_min"].le(response_target).mean() * 100)
+    available = float(sample["unit_available"].mean() * 100)
+\end{lstlisting}
+
+\reportfigure{figures/dashboard_default_overview.png}{0.82\textwidth}{Default dashboard state, showing filters, summary cards, and the incident map.}
+\reportfigure{figures/dashboard_critical_high_overview.png}{0.82\textwidth}{Dashboard with High and Critical severity selected.}
+\reportfigure{figures/dashboard_station_off_overview.png}{0.82\textwidth}{Dashboard with one station switched off; its calls and marker are excluded.}
+\reportfigure{figures/dashboard_low_income_ward_overview.png}{0.82\textwidth}{Dashboard filtered to a selected low-income ward in Dhaka.}
+\reportfigure{figures/dashboard_gauges.png}{0.90\textwidth}{Cropped dashboard gauge section showing the sample response, target, and availability summaries.}
+
+\textbf{Task 4 conclusion.} The controls update the same filtered view across the dashboard. The gauges refresh on a timer, but their values are simulated samples rather than live service measurements.
+
+\subsection{Task 5: Statistical Analysis and Equity}
+This task measures the response-time relationship with station distance and compares response distributions across socioeconomic classes and wards. It combines regression with group summaries and tests so differences can be seen both before and after controlling for distance.
+
+\begin{lstlisting}
+return smf.ols(
+    "response_time_min ~ station_distance_km",
+    data=calls,
+).fit()
+\end{lstlisting}
+
+The fitted OLS model explains 0.540037 of the response-time variation. The estimated slope is positive. Residuals are mostly spread around zero, with a modest increase in spread at higher fitted values.
+
+\begin{table}[H]
+\centering
+\caption{OLS regression of response time on station distance}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|r|r|r|r|r|r|l|}
+\hline
+\textbf{n} & \textbf{Intercept} & \textbf{Slope} & \textbf{CI lower} & \textbf{CI upper} & \textbf{$R^2$} & \textbf{p} \\ \hline
+6766 & 14.535915 & 2.368734 & 2.316628 & 2.420840 & 0.540037 & $<0.001$ \\ \hline
+\end{tabular}
+\end{table}
+
+\reportfigure{figures/stage5_regression_distance_response.png}{0.84\textwidth}{Response time against straight-line distance with the fitted OLS line and 95\% confidence band.}
+\reportfigure{figures/stage5_residuals_vs_fitted.png}{0.84\textwidth}{OLS residuals plotted against fitted response times.}
+\reportfigure{figures/stage5_mean_response_by_class.png}{0.78\textwidth}{Mean response time by socioeconomic class with 95\% confidence intervals.}
+\reportfigure{figures/stage5_response_boxplot_by_class.png}{0.78\textwidth}{Response-time distributions across socioeconomic classes.}
+\reportfigure{figures/stage5_mean_response_by_ward.png}{0.88\textwidth}{Mean response time for each ward, ordered from low to high.}
+
+\begin{table}[H]
+\centering
+\caption{Distance regression fitted separately by class and city}
+\small
+\begin{tabular}{|l|l|r|r|r|}
+\hline
+\textbf{Group type} & \textbf{Group} & \textbf{Calls} & \textbf{Slope (min/km)} & \textbf{$R^2$} \\ \hline
+Class & High & 530 & 2.262347 & 0.346680 \\ \hline
+Class & Middle & 2504 & 2.312509 & 0.504847 \\ \hline
+Class & Low & 3732 & 2.351944 & 0.566864 \\ \hline
+City & Dhaka & 5204 & 2.417425 & 0.531401 \\ \hline
+City & Narayanganj & 1562 & 2.183898 & 0.486030 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Response-time equity summaries by class and ward}
+\scriptsize
+\begin{tabular}{|>{\raggedright\arraybackslash}p{5.0cm}|r|r|r|r|}
+\hline
+\textbf{Class or city and ward} & \textbf{n} & \textbf{Mean (min)} & \textbf{Median (min)} & \textbf{P90 (min)} \\ \hline
+High & 530 & 23.39 & 22.59 & 34.85 \\ \hline
+Middle & 2504 & 21.16 & 20.22 & 34.36 \\ \hline
+Low & 3732 & 25.37 & 24.42 & 39.73 \\ \hline
+Narayanganj | Narayanganj Sadar & 376 & 14.82 & 13.45 & 23.24 \\ \hline
+Dhaka | Uttara & 354 & 15.75 & 13.76 & 24.61 \\ \hline
+Dhaka | Mirpur & 491 & 18.04 & 16.29 & 29.27 \\ \hline
+Narayanganj | Siddhirganj & 754 & 18.96 & 17.32 & 29.35 \\ \hline
+Dhaka | Dhanmondi & 313 & 22.54 & 21.58 & 33.18 \\ \hline
+Dhaka | Demra & 690 & 23.04 & 21.59 & 37.07 \\ \hline
+Dhaka | Mohammadpur & 397 & 23.33 & 22.43 & 34.24 \\ \hline
+Dhaka | Gulshan & 217 & 24.61 & 24.66 & 37.55 \\ \hline
+Dhaka | Lalbagh & 732 & 25.72 & 24.44 & 39.49 \\ \hline
+Narayanganj | Fatullah & 432 & 26.50 & 26.18 & 37.00 \\ \hline
+Dhaka | Badda & 454 & 27.03 & 26.97 & 37.98 \\ \hline
+Dhaka | Korail & 769 & 28.08 & 27.30 & 41.88 \\ \hline
+Dhaka | Kamrangirchar & 787 & 30.58 & 30.10 & 42.20 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Mean response by class before and after distance adjustment}
+\small
+\begin{tabular}{|l|r|r|r|}
+\hline
+\textbf{Class} & \textbf{Mean distance (km)} & \textbf{Raw mean (min)} & \textbf{Adjusted mean (min)} \\ \hline
+High & 4.468 & 23.386 & 21.944 \\ \hline
+Middle & 3.229 & 21.161 & 22.611 \\ \hline
+Low & 4.179 & 25.369 & 24.601 \\ \hline
+\end{tabular}
+\end{table}
+
+At mean station distance 3.850 km, the max-minus-min class gap changes from 4.208 minutes to 2.657 minutes, a decrease of 36.87\%. The difference becomes smaller after adjustment but remains. The group means show that Middle class has the fastest mean response time, not High. The generator builds class and distance effects into this dataset, so these gaps describe the design rather than actual service equity.
+
+\begin{table}[H]
+\centering
+\caption{Group tests and effect size}
+\small
+\begin{tabular}{|r|r|r|r|r|}
+\hline
+\textbf{ANOVA F} & \textbf{ANOVA p} & \textbf{Kruskal-Wallis H} & \textbf{Kruskal-Wallis p} & \textbf{Eta squared} \\ \hline
+134.840757 & $3.77438\times10^{-58}$ & 252.177464 & $1.73924\times10^{-55}$ & 0.038347 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Tukey HSD pairwise class comparisons}
+\small
+\begin{tabular}{|l|l|r|r|r|r|c|}
+\hline
+\textbf{Class 1} & \textbf{Class 2} & \textbf{Mean diff.} & \textbf{Adjusted p} & \textbf{Lower} & \textbf{Upper} & \textbf{Reject} \\ \hline
+High & Low & 1.9830 & 0.0001 & 0.9027 & 3.0633 & Yes \\ \hline
+High & Middle & -2.2253 & $<0.001$ & -3.3381 & -1.1125 & Yes \\ \hline
+Low & Middle & -4.2083 & $<0.001$ & -4.8095 & -3.6071 & Yes \\ \hline
+\end{tabular}
+\end{table}
+
+ANOVA and Kruskal-Wallis both detect class differences in these data. Their p-values are very small with 6766 calls, but eta squared is 0.038347, so class accounts for a small share of the total variation. These tests do not establish that class causes response-time differences.
+
+\textbf{Task 5 conclusion.} Response time increases by 2.368734 minutes per kilometre in the fitted model. Middle class has the lowest mean, and distance adjustment reduces but does not remove the class gap.
+
+\subsection{Task 6: Bias Audit of the Charts}
+I checked the charts for aggregation, scale, sampling, overplotting, imputation, assumptions, and interpretation risks. The audit table below condenses the findings and responses from \texttt{bias\_audit.md}.
+
+\begin{table}[H]
+\centering
+\caption{Bias audit, data preparation and static charts}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{4.5cm}|>{\raggedright\arraybackslash}p{5.0cm}|}
+\hline
+\textbf{Chart} & \textbf{Issue checked} & \textbf{Finding} & \textbf{Fix or reason} \\ \hline
+Severity imputation & Category balance & Mode imputation raises Medium from 31.9\% to 37.4\%. & Counts and imputed labels are disclosed; imputed values are not ground truth. \\ \hline
+IQR filtering & Outlier removal & 229 rows were removed, including 20 additional rows outside the injected range. & Station fences and removal counts are recorded; genuine extremes may be lost. \\ \hline
+Ward-month heatmap & Aggregation and color & Each month pools three years and can hide year changes. & Labels and counts are shown; the year-month chart adds detail. \\ \hline
+Station box plots & Axis and fliers & The axis starts at zero and the full distribution remains. & Fliers are shown and are not assumed to be errors. \\ \hline
+Resource scatter & Overplotting and marker area & Calls overlap; size represents units sent. & Transparency and a bounded scale help, but dense areas remain hard to read. \\ \hline
+Correlation heatmap & Color and interpretation & Correlations can reflect designed relationships and do not show causes. & A fixed diverging scale is centered at zero; no causal claim is made. \\ \hline
+Severity violin & Imputed values & Mode-assigned severity can affect category comparisons. & Imputation is disclosed; original missing labels cannot be recovered. \\ \hline
+Pair plot & Sampling & The plot uses a fixed-seed 1500-row sample. & The sample is labeled; rare patterns may be absent. \\ \hline
+Stage 3 map & Location and overlap & Coordinates are approximate and markers overlap. & Locations are identified as approximate and illustrative. \\ \hline
+Monthly volume & Temporal aggregation & Monthly totals hide daily and within-month changes. & The monthly scale is labeled; it does not establish an Eid dip. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Bias audit, temporal charts, dashboard, and analysis}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{4.5cm}|>{\raggedright\arraybackslash}p{5.0cm}|}
+\hline
+\textbf{Chart} & \textbf{Issue checked} & \textbf{Finding} & \textbf{Fix or reason} \\ \hline
+Calendar seasonality & Sample size & Each calendar-month mean represents three yearly values. & The period is labeled; treat patterns as weak evidence. \\ \hline
+Year-month heatmap & Aggregation and color & Cells show counts on one sequential scale. & Years, months, and count measure remain labeled. \\ \hline
+Weekday-hour heatmap & Denominator & Counts are not adjusted for population or exposure. & Axes and counts are labeled; no risk rate is claimed. \\ \hline
+Decomposition & Short time series & There are 36 points and only three annual cycles. & The decomposition is described as indicative. \\ \hline
+Dashboard KPIs & Aggregation & Filtered averages hide within-group spread and use selected rows as denominator. & Filters and the box plot provide context; percentages use filtered rows. \\ \hline
+Dashboard map & Location and toggles & Approximate points overlap; station markers follow active toggles. & Marker behavior is explained; location limits remain. \\ \hline
+Dashboard charts & Monthly view and hover & Monthly totals hide daily variation; hover is not linked across charts. & Granularity and chart-local hover are disclosed. \\ \hline
+Response gauges & Sampling and target & Gauges use a timed sample, an assumed target, and generated availability. & The feed and target are labeled simulated and unofficial. \\ \hline
+Availability gauge & Data validity & Availability is a generated call-time field, not fleet telemetry. & It is labeled simulated and is not treated as station readiness. \\ \hline
+All analyses & Dataset provenance & Class and distance patterns are designed into the data. & Findings are limited to this dataset, not real services. \\ \hline
+\end{tabular}
+\end{table}
+
+\textbf{Task 6 conclusion.} The audit makes the main risks visible: synthetic patterns, imputation, aggregation, sampling, and approximate locations. Labels and notes help explain them but cannot remove the limits of the data.
+
+% ---------- 5. Interpretation ----------
+\section{Interpretation}
+\subsection{Map and time}
+The map helps the viewer compare the approximate locations of calls and stations. The monthly line shows changes in call volume over time, while the year-month heatmap makes year differences easier to see. The weekday-hour heatmap groups calls by time of day. The decomposition separates the monthly series into components, but its short length limits what can be inferred.
+
+\subsection{Dashboard}
+The dashboard helps the viewer compare filtered calls across its cards, map, monthly line, station box plot, and gauges. The controls make it possible to inspect specific severity, place, date, and station combinations. The gauges summarize a changing sample rather than operational measurements.
+
+\subsection{Equity and regression}
+The regression plot shows the direction and size of the distance relationship, and the residual plot helps check how errors vary across fitted values. The class and ward tables and plots show differences in response-time distributions. The adjusted class means compare the groups at a common distance; the tests and eta squared report evidence and effect size, not cause.
+
+% ---------- 6. Discussion of Limitations ----------
+\section{Discussion of Limitations}
+The data is SYNTHETIC and contains designed patterns, so it has not been validated against real Fire Service records. Middle class has the lowest mean response time in this dataset. One alternative explanation for unadjusted class differences is that the groups have different average distances to their assigned stations.
+\begin{itemize}[leftmargin=*]
+  \item Mode imputation fills missing severity with a common category and shifts the pre-IQR distribution toward Medium.
+  \item The IQR rule removed 20 additional genuine-looking rows as well as injected outliers.
+  \item The pair plot uses a 1500-row sample, so rare patterns may not appear.
+  \item The gauge feed and unit availability are simulated; the 23-minute target is an assumption, not an official standard.
+  \item Monthly totals hide daily changes, including any short Eid/Ramadan dip.
+  \item Station distance is straight-line Haversine distance, not road distance.
+  \item Ward classes and density indices are illustrative, not official measurements.
+  \item No real Fire Service data was available for validation.
+  \item The charts show associations and distributions; they do not establish causes.
+\end{itemize}
+
+\fi
+
+% ---------- Conclusion (all reports) ----------
+\section{Conclusion}
+I prepared a cleaned dataset from 7004 raw rows to 6766 calls and used it for static, map, time, and dashboard views. The fitted distance slope was 2.368734 minutes per kilometre (95\% CI 2.316628 to 2.420840), with $R^2=0.540037$. Mean response was 23.39 minutes for High, 21.16 for Middle, and 25.37 for Low class. Eta squared was 0.038347, and the class gap changed from 4.208 to 2.657 minutes after distance adjustment. These results describe the synthetic project data.
+
+\end{document}

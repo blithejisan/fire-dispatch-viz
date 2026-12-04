@@ -1,0 +1,2 @@
+n,intercept_min,slope_min_per_km,slope_ci95_lower,slope_ci95_upper,r_squared,slope_p_value,residual_variance_note
+6766,14.535915049657916,2.3687338164297422,2.3166275420436424,2.420840090815842,0.5400369323484412,0.0,"Residual spread looks approximately, but not perfectly, constant: the residual SD across five fitted-value quintiles ranges from 5.94 to 7.63 minutes, with a modest increase toward higher fitted values."

@@ -1,0 +1,17 @@
+Stage 1 cleaning log
+Input: data/raw_calls.csv (read only)
+Rows at input: 7004
+Known injected dispatch outliers (45-120 min): 210
+Step 1: Drop exact duplicate rows | rows_before=7004 | rows_after=7000 | rows_removed=4 | Exact duplicate rows dropped: 4
+Step 2: Drop invalid timestamps and add calendar fields | rows_before=7000 | rows_after=6995 | rows_removed=5 | Unparseable timestamps dropped: 5; injected outliers among them: 1
+Step 3: Impute missing severity by incident-type mode | rows_before=6995 | rows_after=6995 | rows_removed=0 | Severity values imputed: 559; global-mode fallbacks: 0
+Step 4: Remove station-specific IQR outliers | rows_before=6995 | rows_after=6766 | rows_removed=229 | Removed: 229; injected outliers removed: 209; extra genuine rows removed: 20; injected outliers retained: 0; injected outliers already dropped with invalid timestamps: 1
+Step 5: Recompute response time | rows_before=6766 | rows_after=6766 | rows_removed=0 | response_time_min equals dispatch_delay_min + travel_time_min
+Step 6: Min-max normalize dispatch delay | rows_before=6766 | rows_after=6766 | rows_removed=0 | dispatch_delay_norm range: 0-1; source min=1.0000, max=15.4600
+Step 7: Validate station distance | rows_before=6766 | rows_after=6766 | rows_removed=0 | Haversine max absolute difference: 0.000556 km (tolerance 0.01 km)
+Final cleaned rows: 6766
+Injected outliers in input: 210
+Injected outliers removed by IQR: 209
+Extra genuine rows removed by IQR: 20
+Injected outliers retained: 0
+Maximum station-distance difference: 0.000556 km

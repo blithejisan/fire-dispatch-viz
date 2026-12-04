@@ -1,0 +1,8 @@
+step,step_name,rows_before,rows_after,rows_removed,details,dispatch_min_used,dispatch_max_used
+1,Drop exact duplicate rows,7004,7000,4,Exact duplicate rows dropped: 4,,
+2,Drop invalid timestamps and add calendar fields,7000,6995,5,Unparseable timestamps dropped: 5; injected outliers among them: 1,,
+3,Impute missing severity by incident-type mode,6995,6995,0,Severity values imputed: 559; global-mode fallbacks: 0,,
+4,Remove station-specific IQR outliers,6995,6766,229,Removed: 229; injected outliers removed: 209; extra genuine rows removed: 20; injected outliers retained: 0; injected outliers already dropped with invalid timestamps: 1,,
+5,Recompute response time,6766,6766,0,response_time_min equals dispatch_delay_min + travel_time_min,,
+6,Min-max normalize dispatch delay,6766,6766,0,"dispatch_delay_norm range: 0-1; source min=1.0000, max=15.4600",1.0,15.46
+7,Validate station distance,6766,6766,0,Haversine max absolute difference: 0.000556 km (tolerance 0.01 km),,

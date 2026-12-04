@@ -1,0 +1,10 @@
+Stage 1 raw-data injection log
+Seed: 251035042
+Base distinct calls: 7000
+Final rows: 7004
+Calls per city (final rows): {'Dhaka': 5376, 'Narayanganj': 1628}
+Missing severity tags: 560 (8.0% of base calls)
+Extreme dispatch-delay outliers (45-120 min): 210
+Exact duplicate rows appended: 4
+Intentionally invalid timestamp strings: 5
+No cleaning or plots were performed.

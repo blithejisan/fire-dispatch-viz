@@ -1,0 +1,20 @@
+Stage 2 static figures
+Input read only: data/cleaned_calls.csv
+Input rows: 6766
+Wards: 13; stations: 8
+Severity order: Low < Medium < High < Critical
+Station box plot order (median response time): Uttara, Narayanganj, Siddhirganj, Mirpur, Demra, Tejgaon, Fulbaria, Postogola
+Pair plot sample: 1500 of 6766 rows; seed=251035042; columns=station_distance_km, dispatch_delay_min, travel_time_min, response_time_min, units_sent
+Exports: six figures, each saved as 300 dpi PNG and SVG.
+figures\stage2_01_ward_month_heatmap.png
+figures\stage2_01_ward_month_heatmap.svg
+figures\stage2_02_response_time_by_station.png
+figures\stage2_02_response_time_by_station.svg
+figures\stage2_03_distance_response_scatter.png
+figures\stage2_03_distance_response_scatter.svg
+figures\stage2_04_numeric_correlation_heatmap.png
+figures\stage2_04_numeric_correlation_heatmap.svg
+figures\stage2_05_response_time_by_severity_violin.png
+figures\stage2_05_response_time_by_severity_violin.svg
+figures\stage2_06_numeric_pairplot.png
+figures\stage2_06_numeric_pairplot.svg

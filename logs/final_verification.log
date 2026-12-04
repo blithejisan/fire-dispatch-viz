@@ -1,0 +1,23 @@
+Project 17 final clean-run verification
+Date: 2026-11-29
+
+Clean run:
+- Removed generated data CSVs (raw calls, cleaned calls, wards, and stations), figures/stage*, tables/*, and logs/*; preserved source code and screenshots.
+- stage1_generate.py: PASS; 7,004 raw rows (7,000 distinct + 4 exact duplicates).
+- Repeated stage1_generate.py: PASS; both raw CSV SHA256 values matched:
+  5F71B3F090EAFF2C65A6A78D3E27E844409131938E9AEC4E5E5CC681A4552185
+- stage1_clean.py: PASS; 6,766 cleaned rows. IQR removed 229 rows, including 209 injected outliers and 20 additional genuine rows.
+- stage2_static.py: PASS; 12 non-empty files (six PNG/SVG figure pairs).
+- stage3_spatial_time.py: PASS; 12 non-empty files (six HTML/PNG pairs); monthly totals sum to 6,766; map API px.scatter_map; all six PNG exports succeeded.
+- stage5_stats.py: PASS; 12 non-empty files (six PNG/SVG pairs) and nine non-empty tables.
+- AppTest suite: PASS; 7 tests passed.
+
+Key Stage 5 values:
+- n=6,766; slope=2.368734 min/km; 95% CI=[2.316628, 2.420840]; R2=0.540037; p<0.001.
+- Mean response (minutes): High=23.39, Middle=21.16, Low=25.37.
+- Eta-squared=0.038347; distance-adjusted class gap persists at 2.657 minutes.
+
+Documentation:
+- requirements.txt pins the nine project runtime/export packages to versions installed in .venv; Playwright remains optional.
+- COVERAGE.md records that the supplied requirements document has no Section 6 / official 1-17 list and identifies the missing report PDF and 8-slide deck.
+- Four existing dashboard screenshots were preserved and verified non-empty.

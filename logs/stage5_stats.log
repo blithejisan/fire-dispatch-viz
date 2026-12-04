@@ -1,0 +1,37 @@
+Stage 5 ethics and analytics
+Input read only: data/cleaned_calls.csv
+Input rows: 6766
+OLS response_time_min ~ station_distance_km: slope=2.368734 min/km; intercept=14.535915 min; R2=0.540037; p=< 0.001; 95% slope CI=[2.316628, 2.420840]; n=6766.
+Residual spread looks approximately, but not perfectly, constant: the residual SD across five fitted-value quintiles ranges from 5.94 to 7.63 minutes, with a modest increase toward higher fitted values.
+Scatter uses all 6766 cleaned calls; no readability sample was needed.
+ANOVA F=134.840757, p=3.77438e-58; Kruskal-Wallis H=252.177464, p=1.73924e-55; eta-squared=0.038347; Tukey HSD alpha=0.05.
+Confounding check at mean station distance 3.850 km: raw class gap=4.208 min; adjusted gap=2.657 min; gap shrinks but persists.
+Average station distance by class: High=4.468 km; Middle=3.229 km; Low=4.179 km
+Plain-language findings:
+- This is SYNTHETIC data with built-in distance and class effects; the analysis recovers designed patterns and says nothing about real Dhaka/Narayanganj Fire Service performance.
+- Across 6,766 calls, response time rises 2.37 minutes per station-distance kilometer (95% CI 2.32 to 2.42; R-squared 0.540; p < 0.001).
+- Mean response by class is High: 23.4 min; Middle: 21.2 min; Low: 25.4 min; mean station distance is High: 4.47 km; Middle: 3.23 km; Low: 4.18 km.
+- Class differences are detected by ANOVA (F=134.84, p=3.8e-58) and Kruskal-Wallis (H=252.18, p=1.7e-55); eta-squared is 0.038.
+- At mean station distance 3.85 km, the max-minus-min class mean gap changes from 4.21 to 2.66 minutes: the adjusted class gap shrinks by 36.9% and remains 2.66 min.
+Verified output: figures\stage5_regression_distance_response.png
+Verified output: figures\stage5_regression_distance_response.svg
+Verified output: figures\stage5_residuals_vs_fitted.png
+Verified output: figures\stage5_residuals_vs_fitted.svg
+Verified output: figures\stage5_group_regression_overlays.png
+Verified output: figures\stage5_group_regression_overlays.svg
+Verified output: figures\stage5_mean_response_by_class.png
+Verified output: figures\stage5_mean_response_by_class.svg
+Verified output: figures\stage5_response_boxplot_by_class.png
+Verified output: figures\stage5_response_boxplot_by_class.svg
+Verified output: figures\stage5_mean_response_by_ward.png
+Verified output: figures\stage5_mean_response_by_ward.svg
+Verified output: tables\stage5_regression_summary.csv
+Verified output: tables\stage5_group_regressions.csv
+Verified output: tables\stage5_equity_summary.csv
+Verified output: tables\stage5_group_tests.csv
+Verified output: tables\stage5_tukey_hsd.csv
+Verified output: tables\stage5_distance_by_class.csv
+Verified output: tables\stage5_adjusted_class_means.csv
+Verified output: tables\stage5_confounding_check.csv
+Verified output: tables\stage5_findings.md
+Verified output: bias_audit.md

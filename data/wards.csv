@@ -1,0 +1,14 @@
+city,ward,socio_class,population_density,lat,lon
+Dhaka,Gulshan,High,3.5,23.7925,90.4078
+Dhaka,Dhanmondi,High,5.1,23.7465,90.376
+Dhaka,Mirpur,Middle,8.0,23.8041,90.3667
+Dhaka,Uttara,Middle,5.7,23.8759,90.3795
+Dhaka,Mohammadpur,Middle,6.6,23.7664,90.3581
+Dhaka,Lalbagh,Low,9.3,23.7191,90.3889
+Dhaka,Demra,Low,8.8,23.7223,90.4761
+Dhaka,Kamrangirchar,Low,10.0,23.7184,90.3659
+Dhaka,Korail,Low,10.0,23.784,90.4055
+Dhaka,Badda,Middle,7.8,23.7806,90.4255
+Narayanganj,Narayanganj Sadar,Middle,6.5,23.6238,90.5005
+Narayanganj,Siddhirganj,Low,9.6,23.7075,90.5145
+Narayanganj,Fatullah,Middle,7.2,23.662,90.445

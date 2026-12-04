@@ -1,0 +1,1 @@
+Design defaults: 16:9, Calibri, white background, green/navy/gold palette, source PNGs copied into `assets/`, and target 23 minutes; reason: follow the requested clean style and the logged dashboard default without changing source files.

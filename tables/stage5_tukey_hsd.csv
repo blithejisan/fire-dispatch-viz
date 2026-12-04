@@ -1,0 +1,4 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+High,Low,1.983,0.0001,0.9027,3.0633,True
+High,Middle,-2.2253,0.0,-3.3381,-1.1125,True
+Low,Middle,-4.2083,0.0,-4.8095,-3.6071,True

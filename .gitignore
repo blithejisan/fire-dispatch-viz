@@ -1,0 +1,39 @@
+# Python environments and generated caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# TeX build products
+*.aux
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+report/*.log
+
+# Local-only study material and course source document
+AGENTS.md
+viva_cheatsheet.md
+notes/
+docs/ADS-0613-216_Project_Manual.pdf
+
+# Repetitive runtime output
+logs/stage4_dashboard.log

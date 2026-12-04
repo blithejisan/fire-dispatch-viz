@@ -1,0 +1,1806 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="938.930564pt" height="639.891602pt" viewBox="0 0 938.930564 639.891602" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T20:40:33.459510</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 639.891602 
+L 938.930564 639.891602 
+L 938.930564 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 151.835957 600.416758 
+L 826.857363 600.416758 
+L 826.857363 23.392383 
+L 151.835957 23.392383 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 179.961849 600.416758 
+L 179.961849 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="179.961849" y="616.469004" transform="rotate(-0 179.961849 616.469004)">Jan</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <path d="M 236.213633 600.416758 
+L 236.213633 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="616.469004" transform="rotate(-0 236.213633 616.469004)">Feb</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <path d="M 292.465417 600.416758 
+L 292.465417 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="292.465417" y="616.469004" transform="rotate(-0 292.465417 616.469004)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <path d="M 348.717201 600.416758 
+L 348.717201 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="348.717201" y="616.469004" transform="rotate(-0 348.717201 616.469004)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <path d="M 404.968984 600.416758 
+L 404.968984 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="404.968984" y="616.469004" transform="rotate(-0 404.968984 616.469004)">May</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <path d="M 461.220768 600.416758 
+L 461.220768 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="461.220768" y="616.469004" transform="rotate(-0 461.220768 616.469004)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <path d="M 517.472552 600.416758 
+L 517.472552 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="517.472552" y="616.469004" transform="rotate(-0 517.472552 616.469004)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <path d="M 573.724336 600.416758 
+L 573.724336 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="573.724336" y="616.469004" transform="rotate(-0 573.724336 616.469004)">Aug</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <path d="M 629.97612 600.416758 
+L 629.97612 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="629.97612" y="616.469004" transform="rotate(-0 629.97612 616.469004)">Sep</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <path d="M 686.227904 600.416758 
+L 686.227904 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="686.227904" y="616.474102" transform="rotate(-0 686.227904 616.474102)">Oct</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <path d="M 742.479687 600.416758 
+L 742.479687 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="742.479687" y="616.469004" transform="rotate(-0 742.479687 616.469004)">Nov</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <path d="M 798.731471 600.416758 
+L 798.731471 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="798.731471" y="616.469004" transform="rotate(-0 798.731471 616.469004)">Dec</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="489.34666" y="630.376445" transform="rotate(-0 489.34666 630.376445)">Calendar month (totals pooled across all three years)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 151.835957 45.585628 
+L 826.857363 45.585628 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="47.655862" transform="rotate(-0 142.335957 47.655862)">Dhaka | Badda</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <path d="M 151.835957 89.972118 
+L 826.857363 89.972118 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="92.042353" transform="rotate(-0 142.335957 92.042353)">Dhaka | Demra</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <path d="M 151.835957 134.358609 
+L 826.857363 134.358609 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="136.428843" transform="rotate(-0 142.335957 136.428843)">Dhaka | Dhanmondi</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <path d="M 151.835957 178.745099 
+L 826.857363 178.745099 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="180.815334" transform="rotate(-0 142.335957 180.815334)">Dhaka | Gulshan</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <path d="M 151.835957 223.13159 
+L 826.857363 223.13159 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="225.201824" transform="rotate(-0 142.335957 225.201824)">Dhaka | Kamrangirchar</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <path d="M 151.835957 267.51808 
+L 826.857363 267.51808 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="269.588314" transform="rotate(-0 142.335957 269.588314)">Dhaka | Korail</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <path d="M 151.835957 311.90457 
+L 826.857363 311.90457 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="313.974805" transform="rotate(-0 142.335957 313.974805)">Dhaka | Lalbagh</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 151.835957 356.291061 
+L 826.857363 356.291061 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="358.361295" transform="rotate(-0 142.335957 358.361295)">Dhaka | Mirpur</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_21">
+      <path d="M 151.835957 400.677551 
+L 826.857363 400.677551 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="402.747785" transform="rotate(-0 142.335957 402.747785)">Dhaka | Mohammadpur</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_22">
+      <path d="M 151.835957 445.064041 
+L 826.857363 445.064041 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="447.134276" transform="rotate(-0 142.335957 447.134276)">Dhaka | Uttara</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_23">
+      <path d="M 151.835957 489.450532 
+L 826.857363 489.450532 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="491.520766" transform="rotate(-0 142.335957 491.520766)">Narayanganj | Fatullah</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_24">
+      <path d="M 151.835957 533.837022 
+L 826.857363 533.837022 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="535.907257" transform="rotate(-0 142.335957 535.907257)">Narayanganj | Narayanganj Sadar</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_25">
+      <path d="M 151.835957 578.223513 
+L 826.857363 578.223513 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #cccccc; stroke-linecap: round"/>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: end; fill: #262626" x="142.335957" y="580.293747" transform="rotate(-0 142.335957 580.293747)">Narayanganj | Siddhirganj</text>
+     </g>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="15.208301" y="311.90457" transform="rotate(-90 15.208301 311.90457)">City | ward</text>
+    </g>
+   </g>
+   <g id="QuadMesh_1">
+    <path d="M 151.835957 23.392383 
+L 208.087741 23.392383 
+L 208.087741 67.778873 
+L 151.835957 67.778873 
+L 151.835957 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #23898e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 23.392383 
+L 264.339525 23.392383 
+L 264.339525 67.778873 
+L 208.087741 67.778873 
+L 208.087741 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #228b8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 23.392383 
+L 320.591309 23.392383 
+L 320.591309 67.778873 
+L 264.339525 67.778873 
+L 264.339525 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 23.392383 
+L 376.843092 23.392383 
+L 376.843092 67.778873 
+L 320.591309 67.778873 
+L 320.591309 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #31668e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 23.392383 
+L 433.094876 23.392383 
+L 433.094876 67.778873 
+L 376.843092 67.778873 
+L 376.843092 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #23898e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 23.392383 
+L 489.34666 23.392383 
+L 489.34666 67.778873 
+L 433.094876 67.778873 
+L 433.094876 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #39558c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 23.392383 
+L 545.598444 23.392383 
+L 545.598444 67.778873 
+L 489.34666 67.778873 
+L 489.34666 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #355e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 23.392383 
+L 601.850228 23.392383 
+L 601.850228 67.778873 
+L 545.598444 67.778873 
+L 545.598444 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 23.392383 
+L 658.102012 23.392383 
+L 658.102012 67.778873 
+L 601.850228 67.778873 
+L 601.850228 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #30698e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 23.392383 
+L 714.353796 23.392383 
+L 714.353796 67.778873 
+L 658.102012 67.778873 
+L 658.102012 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #25838e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 23.392383 
+L 770.605579 23.392383 
+L 770.605579 67.778873 
+L 714.353796 67.778873 
+L 714.353796 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #2d718e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 23.392383 
+L 826.857363 23.392383 
+L 826.857363 67.778873 
+L 770.605579 67.778873 
+L 770.605579 23.392383 
+" clip-path="url(#pd645f32adc)" style="fill: #23898e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 67.778873 
+L 208.087741 67.778873 
+L 208.087741 112.165364 
+L 151.835957 112.165364 
+L 151.835957 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #31b57b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 67.778873 
+L 264.339525 67.778873 
+L 264.339525 112.165364 
+L 208.087741 112.165364 
+L 208.087741 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #c2df23; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 67.778873 
+L 320.591309 67.778873 
+L 320.591309 112.165364 
+L 264.339525 112.165364 
+L 264.339525 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #23a983; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 67.778873 
+L 376.843092 67.778873 
+L 376.843092 112.165364 
+L 320.591309 112.165364 
+L 320.591309 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #60ca60; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 67.778873 
+L 433.094876 67.778873 
+L 433.094876 112.165364 
+L 376.843092 112.165364 
+L 376.843092 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 67.778873 
+L 489.34666 67.778873 
+L 489.34666 112.165364 
+L 433.094876 112.165364 
+L 433.094876 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #2f6b8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 67.778873 
+L 545.598444 67.778873 
+L 545.598444 112.165364 
+L 489.34666 112.165364 
+L 489.34666 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #30698e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 67.778873 
+L 601.850228 67.778873 
+L 601.850228 112.165364 
+L 545.598444 112.165364 
+L 545.598444 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #2db27d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 67.778873 
+L 658.102012 67.778873 
+L 658.102012 112.165364 
+L 601.850228 112.165364 
+L 601.850228 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #26828e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 67.778873 
+L 714.353796 67.778873 
+L 714.353796 112.165364 
+L 658.102012 112.165364 
+L 658.102012 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #40bd72; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 67.778873 
+L 770.605579 67.778873 
+L 770.605579 112.165364 
+L 714.353796 112.165364 
+L 714.353796 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #29af7f; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 67.778873 
+L 826.857363 67.778873 
+L 826.857363 112.165364 
+L 770.605579 112.165364 
+L 770.605579 67.778873 
+" clip-path="url(#pd645f32adc)" style="fill: #25ab82; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 112.165364 
+L 208.087741 112.165364 
+L 208.087741 156.551854 
+L 151.835957 156.551854 
+L 151.835957 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #2f6b8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 112.165364 
+L 264.339525 112.165364 
+L 264.339525 156.551854 
+L 208.087741 156.551854 
+L 208.087741 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #2e6e8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 112.165364 
+L 320.591309 112.165364 
+L 320.591309 156.551854 
+L 264.339525 156.551854 
+L 264.339525 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #33638d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 112.165364 
+L 376.843092 112.165364 
+L 376.843092 156.551854 
+L 320.591309 156.551854 
+L 320.591309 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #2f6b8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 112.165364 
+L 433.094876 112.165364 
+L 433.094876 156.551854 
+L 376.843092 156.551854 
+L 376.843092 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #38598c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 112.165364 
+L 489.34666 112.165364 
+L 489.34666 156.551854 
+L 433.094876 156.551854 
+L 433.094876 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #453581; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 112.165364 
+L 545.598444 112.165364 
+L 545.598444 156.551854 
+L 489.34666 156.551854 
+L 489.34666 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 112.165364 
+L 601.850228 112.165364 
+L 601.850228 156.551854 
+L 545.598444 156.551854 
+L 545.598444 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #3d4e8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 112.165364 
+L 658.102012 112.165364 
+L 658.102012 156.551854 
+L 601.850228 156.551854 
+L 601.850228 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #453882; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 112.165364 
+L 714.353796 112.165364 
+L 714.353796 156.551854 
+L 658.102012 156.551854 
+L 658.102012 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 112.165364 
+L 770.605579 112.165364 
+L 770.605579 156.551854 
+L 714.353796 156.551854 
+L 714.353796 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #3d4e8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 112.165364 
+L 826.857363 112.165364 
+L 826.857363 156.551854 
+L 770.605579 156.551854 
+L 770.605579 112.165364 
+" clip-path="url(#pd645f32adc)" style="fill: #39558c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 156.551854 
+L 208.087741 156.551854 
+L 208.087741 200.938344 
+L 151.835957 200.938344 
+L 151.835957 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #453882; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 156.551854 
+L 264.339525 156.551854 
+L 264.339525 200.938344 
+L 208.087741 200.938344 
+L 208.087741 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 156.551854 
+L 320.591309 156.551854 
+L 320.591309 200.938344 
+L 264.339525 200.938344 
+L 264.339525 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #3f4788; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 156.551854 
+L 376.843092 156.551854 
+L 376.843092 200.938344 
+L 320.591309 200.938344 
+L 320.591309 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 156.551854 
+L 433.094876 156.551854 
+L 433.094876 200.938344 
+L 376.843092 200.938344 
+L 376.843092 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 156.551854 
+L 489.34666 156.551854 
+L 489.34666 200.938344 
+L 433.094876 200.938344 
+L 433.094876 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #482576; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 156.551854 
+L 545.598444 156.551854 
+L 545.598444 200.938344 
+L 489.34666 200.938344 
+L 489.34666 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #472e7c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 156.551854 
+L 601.850228 156.551854 
+L 601.850228 200.938344 
+L 545.598444 200.938344 
+L 545.598444 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #482878; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 156.551854 
+L 658.102012 156.551854 
+L 658.102012 200.938344 
+L 601.850228 200.938344 
+L 601.850228 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #46327e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 156.551854 
+L 714.353796 156.551854 
+L 714.353796 200.938344 
+L 658.102012 200.938344 
+L 658.102012 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 156.551854 
+L 770.605579 156.551854 
+L 770.605579 200.938344 
+L 714.353796 200.938344 
+L 714.353796 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #453882; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 156.551854 
+L 826.857363 156.551854 
+L 826.857363 200.938344 
+L 770.605579 200.938344 
+L 770.605579 156.551854 
+" clip-path="url(#pd645f32adc)" style="fill: #423f85; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 200.938344 
+L 208.087741 200.938344 
+L 208.087741 245.324835 
+L 151.835957 245.324835 
+L 151.835957 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #60ca60; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 200.938344 
+L 264.339525 200.938344 
+L 264.339525 245.324835 
+L 208.087741 245.324835 
+L 208.087741 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #98d83e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 200.938344 
+L 320.591309 200.938344 
+L 320.591309 245.324835 
+L 264.339525 245.324835 
+L 264.339525 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #65cb5e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 200.938344 
+L 376.843092 200.938344 
+L 376.843092 245.324835 
+L 320.591309 245.324835 
+L 320.591309 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #56c667; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 200.938344 
+L 433.094876 200.938344 
+L 433.094876 245.324835 
+L 376.843092 245.324835 
+L 376.843092 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #6ccd5a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 200.938344 
+L 489.34666 200.938344 
+L 489.34666 245.324835 
+L 433.094876 245.324835 
+L 433.094876 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #38b977; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 200.938344 
+L 545.598444 200.938344 
+L 545.598444 245.324835 
+L 489.34666 245.324835 
+L 489.34666 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #1f9a8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 200.938344 
+L 601.850228 200.938344 
+L 601.850228 245.324835 
+L 545.598444 245.324835 
+L 545.598444 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 200.938344 
+L 658.102012 200.938344 
+L 658.102012 245.324835 
+L 601.850228 245.324835 
+L 601.850228 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #21918c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 200.938344 
+L 714.353796 200.938344 
+L 714.353796 245.324835 
+L 658.102012 245.324835 
+L 658.102012 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #40bd72; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 200.938344 
+L 770.605579 200.938344 
+L 770.605579 245.324835 
+L 714.353796 245.324835 
+L 714.353796 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #4ac16d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 200.938344 
+L 826.857363 200.938344 
+L 826.857363 245.324835 
+L 770.605579 245.324835 
+L 770.605579 200.938344 
+" clip-path="url(#pd645f32adc)" style="fill: #25ab82; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 245.324835 
+L 208.087741 245.324835 
+L 208.087741 289.711325 
+L 151.835957 289.711325 
+L 151.835957 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #4ac16d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 245.324835 
+L 264.339525 245.324835 
+L 264.339525 289.711325 
+L 208.087741 289.711325 
+L 208.087741 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #60ca60; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 245.324835 
+L 320.591309 245.324835 
+L 320.591309 289.711325 
+L 264.339525 289.711325 
+L 264.339525 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #6ccd5a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 245.324835 
+L 376.843092 245.324835 
+L 376.843092 289.711325 
+L 320.591309 289.711325 
+L 320.591309 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #5ac864; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 245.324835 
+L 433.094876 245.324835 
+L 433.094876 289.711325 
+L 376.843092 289.711325 
+L 376.843092 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #73d056; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 245.324835 
+L 489.34666 245.324835 
+L 489.34666 289.711325 
+L 433.094876 289.711325 
+L 433.094876 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #277f8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 245.324835 
+L 545.598444 245.324835 
+L 545.598444 289.711325 
+L 489.34666 289.711325 
+L 489.34666 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #218e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 245.324835 
+L 601.850228 245.324835 
+L 601.850228 289.711325 
+L 545.598444 289.711325 
+L 545.598444 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #1f958b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 245.324835 
+L 658.102012 245.324835 
+L 658.102012 289.711325 
+L 601.850228 289.711325 
+L 601.850228 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #29af7f; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 245.324835 
+L 714.353796 245.324835 
+L 714.353796 289.711325 
+L 658.102012 289.711325 
+L 658.102012 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #46c06f; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 245.324835 
+L 770.605579 245.324835 
+L 770.605579 289.711325 
+L 714.353796 289.711325 
+L 714.353796 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #27ad81; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 245.324835 
+L 826.857363 245.324835 
+L 826.857363 289.711325 
+L 770.605579 289.711325 
+L 770.605579 245.324835 
+" clip-path="url(#pd645f32adc)" style="fill: #38b977; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 289.711325 
+L 208.087741 289.711325 
+L 208.087741 334.097816 
+L 151.835957 334.097816 
+L 151.835957 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #2db27d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 289.711325 
+L 264.339525 289.711325 
+L 264.339525 334.097816 
+L 208.087741 334.097816 
+L 208.087741 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #a0da39; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 289.711325 
+L 320.591309 289.711325 
+L 320.591309 334.097816 
+L 264.339525 334.097816 
+L 264.339525 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #2db27d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 289.711325 
+L 376.843092 289.711325 
+L 376.843092 334.097816 
+L 320.591309 334.097816 
+L 320.591309 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #38b977; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 289.711325 
+L 433.094876 289.711325 
+L 433.094876 334.097816 
+L 376.843092 334.097816 
+L 376.843092 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #50c46a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 289.711325 
+L 489.34666 289.711325 
+L 489.34666 334.097816 
+L 433.094876 334.097816 
+L 433.094876 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 289.711325 
+L 545.598444 289.711325 
+L 545.598444 334.097816 
+L 489.34666 334.097816 
+L 489.34666 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #23a983; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 289.711325 
+L 601.850228 289.711325 
+L 601.850228 334.097816 
+L 545.598444 334.097816 
+L 545.598444 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #218e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 289.711325 
+L 658.102012 289.711325 
+L 658.102012 334.097816 
+L 601.850228 334.097816 
+L 601.850228 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 289.711325 
+L 714.353796 289.711325 
+L 714.353796 334.097816 
+L 658.102012 334.097816 
+L 658.102012 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #23a983; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 289.711325 
+L 770.605579 289.711325 
+L 770.605579 334.097816 
+L 714.353796 334.097816 
+L 714.353796 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #40bd72; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 289.711325 
+L 826.857363 289.711325 
+L 826.857363 334.097816 
+L 770.605579 334.097816 
+L 770.605579 289.711325 
+" clip-path="url(#pd645f32adc)" style="fill: #27ad81; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 334.097816 
+L 208.087741 334.097816 
+L 208.087741 378.484306 
+L 151.835957 378.484306 
+L 151.835957 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #23898e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 334.097816 
+L 264.339525 334.097816 
+L 264.339525 378.484306 
+L 208.087741 378.484306 
+L 208.087741 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #228b8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 334.097816 
+L 320.591309 334.097816 
+L 320.591309 378.484306 
+L 264.339525 378.484306 
+L 264.339525 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #25838e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 334.097816 
+L 376.843092 334.097816 
+L 376.843092 378.484306 
+L 320.591309 378.484306 
+L 320.591309 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #1f978b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 334.097816 
+L 433.094876 334.097816 
+L 433.094876 378.484306 
+L 376.843092 378.484306 
+L 376.843092 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #2c728e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 334.097816 
+L 489.34666 334.097816 
+L 489.34666 378.484306 
+L 433.094876 378.484306 
+L 433.094876 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #2d718e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 334.097816 
+L 545.598444 334.097816 
+L 545.598444 378.484306 
+L 489.34666 378.484306 
+L 489.34666 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #33638d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 334.097816 
+L 601.850228 334.097816 
+L 601.850228 378.484306 
+L 545.598444 378.484306 
+L 545.598444 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #33638d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 334.097816 
+L 658.102012 334.097816 
+L 658.102012 378.484306 
+L 601.850228 378.484306 
+L 601.850228 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #365c8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 334.097816 
+L 714.353796 334.097816 
+L 714.353796 378.484306 
+L 658.102012 378.484306 
+L 658.102012 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #20928c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 334.097816 
+L 770.605579 334.097816 
+L 770.605579 378.484306 
+L 714.353796 378.484306 
+L 714.353796 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 334.097816 
+L 826.857363 334.097816 
+L 826.857363 378.484306 
+L 770.605579 378.484306 
+L 770.605579 334.097816 
+" clip-path="url(#pd645f32adc)" style="fill: #25838e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 378.484306 
+L 208.087741 378.484306 
+L 208.087741 422.870796 
+L 151.835957 422.870796 
+L 151.835957 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #26828e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 378.484306 
+L 264.339525 378.484306 
+L 264.339525 422.870796 
+L 208.087741 422.870796 
+L 208.087741 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #228b8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 378.484306 
+L 320.591309 378.484306 
+L 320.591309 422.870796 
+L 264.339525 422.870796 
+L 264.339525 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #30698e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 378.484306 
+L 376.843092 378.484306 
+L 376.843092 422.870796 
+L 320.591309 422.870796 
+L 320.591309 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #2e6e8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 378.484306 
+L 433.094876 378.484306 
+L 433.094876 422.870796 
+L 376.843092 422.870796 
+L 376.843092 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #2e6e8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 378.484306 
+L 489.34666 378.484306 
+L 489.34666 422.870796 
+L 433.094876 422.870796 
+L 433.094876 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 378.484306 
+L 545.598444 378.484306 
+L 545.598444 422.870796 
+L 489.34666 422.870796 
+L 489.34666 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 378.484306 
+L 601.850228 378.484306 
+L 601.850228 422.870796 
+L 545.598444 422.870796 
+L 545.598444 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #355e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 378.484306 
+L 658.102012 378.484306 
+L 658.102012 422.870796 
+L 601.850228 422.870796 
+L 601.850228 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #39558c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 378.484306 
+L 714.353796 378.484306 
+L 714.353796 422.870796 
+L 658.102012 422.870796 
+L 658.102012 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #2c728e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 378.484306 
+L 770.605579 378.484306 
+L 770.605579 422.870796 
+L 714.353796 422.870796 
+L 714.353796 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #2a778e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 378.484306 
+L 826.857363 378.484306 
+L 826.857363 422.870796 
+L 770.605579 422.870796 
+L 770.605579 378.484306 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 422.870796 
+L 208.087741 422.870796 
+L 208.087741 467.257287 
+L 151.835957 467.257287 
+L 151.835957 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #33638d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 422.870796 
+L 264.339525 422.870796 
+L 264.339525 467.257287 
+L 208.087741 467.257287 
+L 208.087741 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 422.870796 
+L 320.591309 422.870796 
+L 320.591309 467.257287 
+L 264.339525 467.257287 
+L 264.339525 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 422.870796 
+L 376.843092 422.870796 
+L 376.843092 467.257287 
+L 320.591309 467.257287 
+L 320.591309 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #31668e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 422.870796 
+L 433.094876 422.870796 
+L 433.094876 467.257287 
+L 376.843092 467.257287 
+L 376.843092 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 422.870796 
+L 489.34666 422.870796 
+L 489.34666 467.257287 
+L 433.094876 467.257287 
+L 433.094876 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #453882; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 422.870796 
+L 545.598444 422.870796 
+L 545.598444 467.257287 
+L 489.34666 467.257287 
+L 489.34666 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #404588; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 422.870796 
+L 601.850228 422.870796 
+L 601.850228 467.257287 
+L 545.598444 467.257287 
+L 545.598444 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #3c508b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 422.870796 
+L 658.102012 422.870796 
+L 658.102012 467.257287 
+L 601.850228 467.257287 
+L 601.850228 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #3e4a89; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 422.870796 
+L 714.353796 422.870796 
+L 714.353796 467.257287 
+L 658.102012 467.257287 
+L 658.102012 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #297a8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 422.870796 
+L 770.605579 422.870796 
+L 770.605579 467.257287 
+L 714.353796 467.257287 
+L 714.353796 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #355e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 422.870796 
+L 826.857363 422.870796 
+L 826.857363 467.257287 
+L 770.605579 467.257287 
+L 770.605579 422.870796 
+" clip-path="url(#pd645f32adc)" style="fill: #355e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 467.257287 
+L 208.087741 467.257287 
+L 208.087741 511.643777 
+L 151.835957 511.643777 
+L 151.835957 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #31668e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 467.257287 
+L 264.339525 467.257287 
+L 264.339525 511.643777 
+L 208.087741 511.643777 
+L 208.087741 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #1f978b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 467.257287 
+L 320.591309 467.257287 
+L 320.591309 511.643777 
+L 264.339525 511.643777 
+L 264.339525 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #2e6e8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 467.257287 
+L 376.843092 467.257287 
+L 376.843092 511.643777 
+L 320.591309 511.643777 
+L 320.591309 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #1f978b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 467.257287 
+L 433.094876 467.257287 
+L 433.094876 511.643777 
+L 376.843092 511.643777 
+L 376.843092 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #30698e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 467.257287 
+L 489.34666 467.257287 
+L 489.34666 511.643777 
+L 433.094876 511.643777 
+L 433.094876 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #39558c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 467.257287 
+L 545.598444 467.257287 
+L 545.598444 511.643777 
+L 489.34666 511.643777 
+L 489.34666 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #3d4e8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 467.257287 
+L 601.850228 467.257287 
+L 601.850228 511.643777 
+L 545.598444 511.643777 
+L 545.598444 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #355e8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 467.257287 
+L 658.102012 467.257287 
+L 658.102012 511.643777 
+L 601.850228 511.643777 
+L 601.850228 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 467.257287 
+L 714.353796 467.257287 
+L 714.353796 511.643777 
+L 658.102012 511.643777 
+L 658.102012 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 467.257287 
+L 770.605579 467.257287 
+L 770.605579 511.643777 
+L 714.353796 511.643777 
+L 714.353796 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #24868e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 467.257287 
+L 826.857363 467.257287 
+L 826.857363 511.643777 
+L 770.605579 511.643777 
+L 770.605579 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: #2a778e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 511.643777 
+L 208.087741 511.643777 
+L 208.087741 556.030267 
+L 151.835957 556.030267 
+L 151.835957 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #2b758e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 511.643777 
+L 264.339525 511.643777 
+L 264.339525 556.030267 
+L 208.087741 556.030267 
+L 208.087741 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #287d8e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 511.643777 
+L 320.591309 511.643777 
+L 320.591309 556.030267 
+L 264.339525 556.030267 
+L 264.339525 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #31668e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 511.643777 
+L 376.843092 511.643777 
+L 376.843092 556.030267 
+L 320.591309 556.030267 
+L 320.591309 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #31668e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 511.643777 
+L 433.094876 511.643777 
+L 433.094876 556.030267 
+L 376.843092 556.030267 
+L 376.843092 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #34618d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 511.643777 
+L 489.34666 511.643777 
+L 489.34666 556.030267 
+L 433.094876 556.030267 
+L 433.094876 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #3d4e8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 511.643777 
+L 545.598444 511.643777 
+L 545.598444 556.030267 
+L 489.34666 556.030267 
+L 489.34666 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #424186; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 511.643777 
+L 601.850228 511.643777 
+L 601.850228 556.030267 
+L 545.598444 556.030267 
+L 545.598444 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #3a538b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 511.643777 
+L 658.102012 511.643777 
+L 658.102012 556.030267 
+L 601.850228 556.030267 
+L 601.850228 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #423f85; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 511.643777 
+L 714.353796 511.643777 
+L 714.353796 556.030267 
+L 658.102012 556.030267 
+L 658.102012 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #2d718e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 511.643777 
+L 770.605579 511.643777 
+L 770.605579 556.030267 
+L 714.353796 556.030267 
+L 714.353796 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #26828e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 511.643777 
+L 826.857363 511.643777 
+L 826.857363 556.030267 
+L 770.605579 556.030267 
+L 770.605579 511.643777 
+" clip-path="url(#pd645f32adc)" style="fill: #2a778e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 151.835957 556.030267 
+L 208.087741 556.030267 
+L 208.087741 600.416758 
+L 151.835957 600.416758 
+L 151.835957 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #2db27d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 208.087741 556.030267 
+L 264.339525 556.030267 
+L 264.339525 600.416758 
+L 208.087741 600.416758 
+L 208.087741 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #fde725; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 264.339525 556.030267 
+L 320.591309 556.030267 
+L 320.591309 600.416758 
+L 264.339525 600.416758 
+L 264.339525 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #6ccd5a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 320.591309 556.030267 
+L 376.843092 556.030267 
+L 376.843092 600.416758 
+L 320.591309 600.416758 
+L 320.591309 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #34b679; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 376.843092 556.030267 
+L 433.094876 556.030267 
+L 433.094876 600.416758 
+L 376.843092 600.416758 
+L 376.843092 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #34b679; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 433.094876 556.030267 
+L 489.34666 556.030267 
+L 489.34666 600.416758 
+L 433.094876 600.416758 
+L 433.094876 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #21918c; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 489.34666 556.030267 
+L 545.598444 556.030267 
+L 545.598444 600.416758 
+L 489.34666 600.416758 
+L 489.34666 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #26828e; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 545.598444 556.030267 
+L 601.850228 556.030267 
+L 601.850228 600.416758 
+L 545.598444 600.416758 
+L 545.598444 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #228b8d; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 601.850228 556.030267 
+L 658.102012 556.030267 
+L 658.102012 600.416758 
+L 601.850228 600.416758 
+L 601.850228 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #1f978b; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 658.102012 556.030267 
+L 714.353796 556.030267 
+L 714.353796 600.416758 
+L 658.102012 600.416758 
+L 658.102012 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #46c06f; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 714.353796 556.030267 
+L 770.605579 556.030267 
+L 770.605579 600.416758 
+L 714.353796 600.416758 
+L 714.353796 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #1f9a8a; stroke: #ffffff; stroke-width: 0.35"/>
+    <path d="M 770.605579 556.030267 
+L 826.857363 556.030267 
+L 826.857363 600.416758 
+L 770.605579 600.416758 
+L 770.605579 556.030267 
+" clip-path="url(#pd645f32adc)" style="fill: #60ca60; stroke: #ffffff; stroke-width: 0.35"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 151.835957 467.257287 
+L 826.857363 467.257287 
+" clip-path="url(#pd645f32adc)" style="fill: none; stroke: #ffffff; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="48.173519" transform="rotate(-0 179.961849 48.173519)">46</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="48.173519" transform="rotate(-0 236.213633 48.173519)">47</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="48.173519" transform="rotate(-0 292.465417 48.173519)">45</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="48.173519" transform="rotate(-0 348.717201 48.173519)">32</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="48.173519" transform="rotate(-0 404.968984 48.173519)">46</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="48.173519" transform="rotate(-0 461.220768 48.173519)">26</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="48.173519" transform="rotate(-0 517.472552 48.173519)">29</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="48.173519" transform="rotate(-0 573.724336 48.173519)">24</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="48.173519" transform="rotate(-0 629.97612 48.173519)">33</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="48.173519" transform="rotate(-0 686.227904 48.173519)">44</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="48.173519" transform="rotate(-0 742.479687 48.173519)">36</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="48.173519" transform="rotate(-0 798.731471 48.173519)">46</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="92.560009" transform="rotate(-0 179.961849 92.560009)">64</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="92.560009" transform="rotate(-0 236.213633 92.560009)">89</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="92.560009" transform="rotate(-0 292.465417 92.560009)">59</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="348.717201" y="92.560009" transform="rotate(-0 348.717201 92.560009)">74</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="92.560009" transform="rotate(-0 404.968984 92.560009)">41</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="92.560009" transform="rotate(-0 461.220768 92.560009)">34</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="92.560009" transform="rotate(-0 517.472552 92.560009)">33</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="92.560009" transform="rotate(-0 573.724336 92.560009)">63</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="92.560009" transform="rotate(-0 629.97612 92.560009)">43</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="92.560009" transform="rotate(-0 686.227904 92.560009)">68</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="92.560009" transform="rotate(-0 742.479687 92.560009)">62</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="92.560009" transform="rotate(-0 798.731471 92.560009)">60</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="136.946499" transform="rotate(-0 179.961849 136.946499)">34</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="136.946499" transform="rotate(-0 236.213633 136.946499)">35</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="136.946499" transform="rotate(-0 292.465417 136.946499)">31</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="136.946499" transform="rotate(-0 348.717201 136.946499)">34</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="136.946499" transform="rotate(-0 404.968984 136.946499)">27</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="136.946499" transform="rotate(-0 461.220768 136.946499)">15</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="136.946499" transform="rotate(-0 517.472552 136.946499)">25</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="136.946499" transform="rotate(-0 573.724336 136.946499)">23</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="136.946499" transform="rotate(-0 629.97612 136.946499)">16</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="136.946499" transform="rotate(-0 686.227904 136.946499)">24</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="136.946499" transform="rotate(-0 742.479687 136.946499)">23</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="136.946499" transform="rotate(-0 798.731471 136.946499)">26</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="181.33299" transform="rotate(-0 179.961849 181.33299)">16</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="181.33299" transform="rotate(-0 236.213633 181.33299)">24</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="181.33299" transform="rotate(-0 292.465417 181.33299)">21</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="181.33299" transform="rotate(-0 348.717201 181.33299)">25</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="181.33299" transform="rotate(-0 404.968984 181.33299)">24</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="181.33299" transform="rotate(-0 461.220768 181.33299)">10</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="181.33299" transform="rotate(-0 517.472552 181.33299)">13</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="181.33299" transform="rotate(-0 573.724336 181.33299)">11</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="181.33299" transform="rotate(-0 629.97612 181.33299)">14</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="181.33299" transform="rotate(-0 686.227904 181.33299)">25</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="181.33299" transform="rotate(-0 742.479687 181.33299)">16</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="181.33299" transform="rotate(-0 798.731471 181.33299)">18</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="179.961849" y="225.71948" transform="rotate(-0 179.961849 225.71948)">74</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="225.71948" transform="rotate(-0 236.213633 225.71948)">83</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="292.465417" y="225.71948" transform="rotate(-0 292.465417 225.71948)">75</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="348.717201" y="225.71948" transform="rotate(-0 348.717201 225.71948)">72</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="404.968984" y="225.71948" transform="rotate(-0 404.968984 225.71948)">76</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="225.71948" transform="rotate(-0 461.220768 225.71948)">66</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="225.71948" transform="rotate(-0 517.472552 225.71948)">53</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="225.71948" transform="rotate(-0 573.724336 225.71948)">41</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="225.71948" transform="rotate(-0 629.97612 225.71948)">49</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="225.71948" transform="rotate(-0 686.227904 225.71948)">68</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="742.479687" y="225.71948" transform="rotate(-0 742.479687 225.71948)">70</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="225.71948" transform="rotate(-0 798.731471 225.71948)">60</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="179.961849" y="270.105971" transform="rotate(-0 179.961849 270.105971)">70</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="270.105971" transform="rotate(-0 236.213633 270.105971)">74</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="292.465417" y="270.105971" transform="rotate(-0 292.465417 270.105971)">76</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="348.717201" y="270.105971" transform="rotate(-0 348.717201 270.105971)">73</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="404.968984" y="270.105971" transform="rotate(-0 404.968984 270.105971)">77</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="270.105971" transform="rotate(-0 461.220768 270.105971)">42</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="270.105971" transform="rotate(-0 517.472552 270.105971)">48</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="270.105971" transform="rotate(-0 573.724336 270.105971)">51</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="270.105971" transform="rotate(-0 629.97612 270.105971)">62</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="270.105971" transform="rotate(-0 686.227904 270.105971)">69</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="270.105971" transform="rotate(-0 742.479687 270.105971)">61</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="270.105971" transform="rotate(-0 798.731471 270.105971)">66</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="314.492461" transform="rotate(-0 179.961849 314.492461)">63</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="314.492461" transform="rotate(-0 236.213633 314.492461)">84</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="314.492461" transform="rotate(-0 292.465417 314.492461)">63</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="314.492461" transform="rotate(-0 348.717201 314.492461)">66</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="404.968984" y="314.492461" transform="rotate(-0 404.968984 314.492461)">71</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="314.492461" transform="rotate(-0 461.220768 314.492461)">45</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="314.492461" transform="rotate(-0 517.472552 314.492461)">59</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="314.492461" transform="rotate(-0 573.724336 314.492461)">48</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="314.492461" transform="rotate(-0 629.97612 314.492461)">45</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="314.492461" transform="rotate(-0 686.227904 314.492461)">59</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="314.492461" transform="rotate(-0 742.479687 314.492461)">68</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="314.492461" transform="rotate(-0 798.731471 314.492461)">61</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="358.878951" transform="rotate(-0 179.961849 358.878951)">46</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="358.878951" transform="rotate(-0 236.213633 358.878951)">47</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="358.878951" transform="rotate(-0 292.465417 358.878951)">44</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="358.878951" transform="rotate(-0 348.717201 358.878951)">52</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="358.878951" transform="rotate(-0 404.968984 358.878951)">37</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="358.878951" transform="rotate(-0 461.220768 358.878951)">36</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="358.878951" transform="rotate(-0 517.472552 358.878951)">31</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="358.878951" transform="rotate(-0 573.724336 358.878951)">31</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="358.878951" transform="rotate(-0 629.97612 358.878951)">28</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="358.878951" transform="rotate(-0 686.227904 358.878951)">50</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="358.878951" transform="rotate(-0 742.479687 358.878951)">45</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="358.878951" transform="rotate(-0 798.731471 358.878951)">44</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="403.265442" transform="rotate(-0 179.961849 403.265442)">43</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="403.265442" transform="rotate(-0 236.213633 403.265442)">47</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="403.265442" transform="rotate(-0 292.465417 403.265442)">33</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="403.265442" transform="rotate(-0 348.717201 403.265442)">35</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="403.265442" transform="rotate(-0 404.968984 403.265442)">35</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="403.265442" transform="rotate(-0 461.220768 403.265442)">24</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="403.265442" transform="rotate(-0 517.472552 403.265442)">24</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="403.265442" transform="rotate(-0 573.724336 403.265442)">29</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="403.265442" transform="rotate(-0 629.97612 403.265442)">26</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="403.265442" transform="rotate(-0 686.227904 403.265442)">37</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="403.265442" transform="rotate(-0 742.479687 403.265442)">39</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="403.265442" transform="rotate(-0 798.731471 403.265442)">25</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="447.651932" transform="rotate(-0 179.961849 447.651932)">31</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="447.651932" transform="rotate(-0 236.213633 447.651932)">45</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="447.651932" transform="rotate(-0 292.465417 447.651932)">25</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="447.651932" transform="rotate(-0 348.717201 447.651932)">32</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="447.651932" transform="rotate(-0 404.968984 447.651932)">41</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="447.651932" transform="rotate(-0 461.220768 447.651932)">16</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="447.651932" transform="rotate(-0 517.472552 447.651932)">20</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="447.651932" transform="rotate(-0 573.724336 447.651932)">24</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="447.651932" transform="rotate(-0 629.97612 447.651932)">22</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="447.651932" transform="rotate(-0 686.227904 447.651932)">40</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="447.651932" transform="rotate(-0 742.479687 447.651932)">29</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="447.651932" transform="rotate(-0 798.731471 447.651932)">29</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="492.038422" transform="rotate(-0 179.961849 492.038422)">32</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="492.038422" transform="rotate(-0 236.213633 492.038422)">52</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="492.038422" transform="rotate(-0 292.465417 492.038422)">35</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="492.038422" transform="rotate(-0 348.717201 492.038422)">52</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="492.038422" transform="rotate(-0 404.968984 492.038422)">33</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="492.038422" transform="rotate(-0 461.220768 492.038422)">26</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="492.038422" transform="rotate(-0 517.472552 492.038422)">23</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="492.038422" transform="rotate(-0 573.724336 492.038422)">29</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="492.038422" transform="rotate(-0 629.97612 492.038422)">25</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="492.038422" transform="rotate(-0 686.227904 492.038422)">41</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="492.038422" transform="rotate(-0 742.479687 492.038422)">45</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="492.038422" transform="rotate(-0 798.731471 492.038422)">39</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="536.424913" transform="rotate(-0 179.961849 536.424913)">38</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="236.213633" y="536.424913" transform="rotate(-0 236.213633 536.424913)">41</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="292.465417" y="536.424913" transform="rotate(-0 292.465417 536.424913)">32</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="536.424913" transform="rotate(-0 348.717201 536.424913)">32</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="536.424913" transform="rotate(-0 404.968984 536.424913)">30</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="536.424913" transform="rotate(-0 461.220768 536.424913)">23</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="536.424913" transform="rotate(-0 517.472552 536.424913)">19</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="536.424913" transform="rotate(-0 573.724336 536.424913)">25</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="536.424913" transform="rotate(-0 629.97612 536.424913)">18</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="536.424913" transform="rotate(-0 686.227904 536.424913)">36</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="536.424913" transform="rotate(-0 742.479687 536.424913)">43</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="798.731471" y="536.424913" transform="rotate(-0 798.731471 536.424913)">39</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="179.961849" y="580.811403" transform="rotate(-0 179.961849 580.811403)">63</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="236.213633" y="580.811403" transform="rotate(-0 236.213633 580.811403)">98</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="292.465417" y="580.811403" transform="rotate(-0 292.465417 580.811403)">76</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="348.717201" y="580.811403" transform="rotate(-0 348.717201 580.811403)">65</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="404.968984" y="580.811403" transform="rotate(-0 404.968984 580.811403)">65</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="461.220768" y="580.811403" transform="rotate(-0 461.220768 580.811403)">49</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="517.472552" y="580.811403" transform="rotate(-0 517.472552 580.811403)">43</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="573.724336" y="580.811403" transform="rotate(-0 573.724336 580.811403)">47</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="629.97612" y="580.811403" transform="rotate(-0 629.97612 580.811403)">52</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.227904" y="580.811403" transform="rotate(-0 686.227904 580.811403)">69</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="742.479687" y="580.811403" transform="rotate(-0 742.479687 580.811403)">53</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 10px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="798.731471" y="580.811403" transform="rotate(-0 798.731471 580.811403)">74</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 14px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="489.34666" y="17.392383" transform="rotate(-0 489.34666 17.392383)">Fire incidents by ward and calendar month (2023-2025)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 869.046201 600.416758 
+L 897.89742 600.416758 
+L 897.89742 23.392383 
+L 869.046201 23.392383 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_14">
+     <g id="line2d_27">
+      <defs>
+       <path id="m195a81d00c" d="M 0 0 
+L 6 0 
+" style="stroke: #262626; stroke-width: 1.25"/>
+      </defs>
+      <g>
+       <use xlink:href="#m195a81d00c" x="897.89742" y="600.416758" style="fill: #262626; stroke: #262626; stroke-width: 1.25"/>
+      </g>
+     </g>
+     <g id="text_185">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: start; fill: #262626" x="907.39742" y="603.692881" transform="rotate(-0 907.39742 603.692881)">0</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m195a81d00c" x="897.89742" y="482.656681" style="fill: #262626; stroke: #262626; stroke-width: 1.25"/>
+      </g>
+     </g>
+     <g id="text_186">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: start; fill: #262626" x="907.39742" y="485.932804" transform="rotate(-0 907.39742 485.932804)">20</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m195a81d00c" x="897.89742" y="364.896605" style="fill: #262626; stroke: #262626; stroke-width: 1.25"/>
+      </g>
+     </g>
+     <g id="text_187">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: start; fill: #262626" x="907.39742" y="368.172728" transform="rotate(-0 907.39742 368.172728)">40</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m195a81d00c" x="897.89742" y="247.136528" style="fill: #262626; stroke: #262626; stroke-width: 1.25"/>
+      </g>
+     </g>
+     <g id="text_188">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: start; fill: #262626" x="907.39742" y="250.412651" transform="rotate(-0 907.39742 250.412651)">60</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m195a81d00c" x="897.89742" y="129.376452" style="fill: #262626; stroke: #262626; stroke-width: 1.25"/>
+      </g>
+     </g>
+     <g id="text_189">
+      <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: start; fill: #262626" x="907.39742" y="132.652575" transform="rotate(-0 907.39742 132.652575)">80</text>
+     </g>
+    </g>
+    <g id="text_190">
+     <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #262626" x="929.415408" y="311.90457" transform="rotate(-90 929.415408 311.90457)">Incident count (Jan 2023-Dec 2025)</text>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" id="image5a0386de11" transform="scale(1 -1) translate(0 -577.2)" x="869.04" y="-23.28" width="28.8" height="577.2"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_4">
+    <path d="M 869.046201 600.416758 
+L 883.471811 600.416758 
+L 897.89742 600.416758 
+L 897.89742 23.392383 
+L 883.471811 23.392383 
+L 869.046201 23.392383 
+L 869.046201 600.416758 
+z
+" style="fill: none"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd645f32adc">
+   <rect x="151.835957" y="23.392383" width="675.021406" height="577.024375"/>
+  </clipPath>
+ </defs>
+</svg>

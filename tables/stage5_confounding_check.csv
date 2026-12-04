@@ -1,0 +1,2 @@
+n,mean_station_distance_km,raw_class_mean_range_min,adjusted_class_mean_range_min,gap_change_percent,gap_status,adjusted_model_r_squared,distance_slope_min_per_km
+6766,3.8503634348211646,4.208289386499285,2.656860786926927,36.86601507371459,shrinks but persists,0.5509208204253813,2.3353916590777417
